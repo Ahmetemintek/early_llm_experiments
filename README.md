@@ -1,6 +1,8 @@
 # LLM Projects Repository
 
-Welcome to my collection of projects related to **Large Language Models (LLMs)**. This repository serves as a showcase for various applications and experiments I've developed using LLM technologies.
+This repository contains a collection of practical experiments and small applications developed while exploring Large Language Models (LLMs) and their applications.
+
+These implementations represent earlier explorations of LLM technologies, providing hands-on experience with different frameworks, tools and approaches.
 
 ## Repository Structure
 
